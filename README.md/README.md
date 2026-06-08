@@ -1,6 +1,6 @@
 # Consulta CEP API - n8n
 
-Projeto desenvolvido em n8n para consulta de CEP utilizando a API pública ViaCEP.
+Projeto desenvolvido utilizando n8n para consulta de CEP através da API ViaCEP.
 
 ## Objetivo
 
@@ -13,7 +13,6 @@ Receber um CEP através de um endpoint HTTP e retornar informações padronizada
 * Webhook
 * HTTP Request
 * ViaCEP
-* GitHub
 
 ## Endpoint
 
@@ -27,15 +26,13 @@ Exemplo:
 
 ## Exemplo de Retorno
 
-```json
 {
-  "cep": "01001-000",
-  "logradouro": "Praça da Sé",
-  "bairro": "Sé",
-  "cidade": "São Paulo",
-  "uf": "SP"
+"cep": "01001-000",
+"logradouro": "Praça da Sé",
+"bairro": "Sé",
+"cidade": "São Paulo",
+"uf": "SP"
 }
-```
 
 ## Fluxo
 
@@ -48,8 +45,8 @@ Webhook
 
 * Consulta CEP em tempo real
 * Consumo de API REST
-* Transformação de dados
-* Resposta JSON simplificada
+* Transformação dos dados
+* Resposta simplificada em JSON
 
 ## Autor
 
